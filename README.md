@@ -16,8 +16,9 @@ My biggest project is the booking and payments platform behind [thetripman.com](
 | 🪶 | **Feather** · [live](https://www.feathertrade.org/) | Market insights platform built by a team of four, ranked first of 50+ projects at Sheridan's 2026 showcase. I own the API gateway and the security work behind it. |
 | 🌸 | **Bloom** · [live](https://bloom-cal.vercel.app) | Calendar, tasks, habits, notes, journal, goals and a focus timer in one app. Keeps working with no connection and syncs when you're back. |
 | 🧁 | **Puuffy** · [live](https://www.puuffy.ca) | The website of a bakery and ice cream shop on Spadina. I built it before the shop opened and I'm still keeping it fed. |
-| ⚖️ | **[Cited](https://github.com/Cengizbey-m/Cited)** | An AI agent for Canadian privacy and anti-money-laundering questions. Plain code checks every quote and number before you see the answer, because "the model said so" is not a legal source. |
-| 🎮 | **[LANdlord](https://github.com/Cengizbey-m/LANdlord)** | Runs a gaming cafe floor: who's on which PC, how long they have left, what they owe. When the time is up, the PC locks itself. No arguing with the counter. |
+| ⚖️ | **[Cited](https://github.com/Cengizbey-m/Cited)** · [search the law](https://askcited.vercel.app) | An AI agent for Canadian privacy and anti-money-laundering questions. Plain code checks every quote and number before you see the answer, because "the model said so" is not a legal source. |
+| 🎮 | **[LANdlord](https://github.com/Cengizbey-m/LANdlord)** · [live](https://lan-lord.vercel.app) | Runs a gaming cafe floor: who's on which PC, how long they have left, what they owe. When the time is up, the PC locks itself. No arguing with the counter. |
+| 🃏 | **Clear to Act** · [live](https://clear-to-act.vercel.app) | Before a law firm takes a new client, it has to know whether it already works for the other side. This one searches every name the firm has ever met, spelled right or not, and explains each match in one sentence. C#, .NET 10 and SQL Server. |
 | 🥖 | **[Le Pathétique](https://github.com/Cengizbey-m/Le-Pathetique)** · [devpost](https://devpost.com/software/le-pathetique) | Built solo in one weekend at BearHacks 2026. Point your camera at your sad dinner and a snobby French critic reviews it out loud, then hands you three recipes to redeem yourself. |
 
 ### Toolbox
@@ -27,7 +28,7 @@ My biggest project is the booking and payments platform behind [thetripman.com](
   <img src="https://skillicons.dev/icons?i=python,fastapi,docker,githubactions,vercel,git,linux,cs&theme=dark" alt="Python, FastAPI, Docker, GitHub Actions, Vercel, Git, Linux, C#" />
 </p>
 
-Every day: TypeScript, React, Next.js, Node, PostgreSQL and Stripe. Comfortable with: Python, FastAPI, Docker and CI pipelines. Next on my list: Playwright and Java 21.
+Every day: TypeScript, React, Next.js, Node, PostgreSQL and Stripe. Comfortable with: Python, FastAPI, Docker, Playwright and CI pipelines. Back into it lately: C# and .NET. Next on my list: Java 21.
 
 ### Right now
 
